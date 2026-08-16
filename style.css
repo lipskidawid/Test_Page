@@ -231,6 +231,24 @@ body {
   box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
 }
 
+.legacy-pricing {
+  display: none;
+}
+
+.pricing-category {
+  margin: 1.25rem 0 0.25rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 1px solid #d8cfc4;
+  color: #806248;
+  font-family: 'Playfair Display', serif;
+  font-size: 1.15rem;
+  letter-spacing: 0.08em;
+}
+
+.pricing-category:first-child {
+  margin-top: 0;
+}
+
 .pricing-item {
   display: flex;
   justify-content: space-between;
